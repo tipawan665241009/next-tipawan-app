@@ -1,0 +1,29 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@300;400;500;600;700&display=swap');
+
+
+@import "tailwindcss";
+
+
+:root {
+  --background: #ffffff;
+  --foreground: #2c2c2c;
+}
+
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #2c2c2c;
+    --foreground: #ffffff;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Libre Franklin', Arial, Helvetica, sans-serif;
+}
+
+.filter-orange {
+  filter: invert(53%) sepia(92%) saturate(2497%) hue-rotate(360deg) brightness(97%) contrast(101%);
+}
